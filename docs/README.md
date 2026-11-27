@@ -1,5 +1,8 @@
 # Documentação
 
+- `relatorio-mvp-3e-operacoes-2026-11-25.docx`: relatório final de MVP (produto, telas, requisitos, valor, modelo de negócio, arquitetura, spec-driven, banco e evidências).
+- `relatorio-mvp-3e-operacoes-2026-11-25.pdf`: versão em PDF do relatório final de MVP.
+- `relatorio-mvp/relatorio.md`: fonte Markdown do relatório, com diagramas e capturas em `relatorio-mvp/img/`.
 - `panorama-do-projeto.md`: visão geral — o que é, metodologia, funcionalidades, estado e como seguir.
 - `diagnostico-docentes.md`: problemas relatados, causas, correções e plano de execução.
 - `diagnostico-operador.md`: análise do perfil Operador, telas, ocorrências e visão do gerente.
